@@ -1,16 +1,14 @@
-const filterBtn = document.getElementById("filter-btn");
-const filterCloseBtn = document.getElementById("filter-close-btn");
-const productFilterPanel = document.getElementById("product-filter");
+import { MobileFilterComponent } from "../components/mobileFilters/mobileFilter.js";
 
-function openMobileFilter() {
-  productFilterPanel?.classList.remove("hidden");
-  document.body.classList.add("overflow-hidden");
-}
-
-function closeMobileFilter() {
-  productFilterPanel?.classList.add("hidden");
-  document.body.classList.remove("overflow-hidden");
-}
-
-filterBtn?.addEventListener("click", openMobileFilter);
-filterCloseBtn?.addEventListener("click", closeMobileFilter);
+const productFilter = new MobileFilterComponent({
+  panelId: "product-filter",
+  openBtnId: "filter-btn",
+  closeBtnId: "filter-close-btn",
+  onApply: (selectedCategories) => {
+    console.log("گروه‌های انتخاب‌شده:", selectedCategories);
+    // اینجا فیلتر کردن محصولات یا ارسال درخواست به API انجام می‌شود
+  },
+  onReset: () => {
+    console.log("فیلترها پاک شدند");
+  },
+});

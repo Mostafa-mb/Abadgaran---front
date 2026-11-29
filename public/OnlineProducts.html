@@ -13,14 +13,15 @@
 
 
     <!-- filter section -->
-    <section id="product-filter" class="fixed inset-0 z-20 bg-white overflow-y-auto md:hidden transition-all">
-        <div class="flex flex-col ">
+    <section id="product-filter"
+        class="fixed inset-0 z-20 bg-white overflow-y-auto md:hidden opacity-0 pointer-events-none transition-opacity duration-200 ease-out">
+        <div class="flex flex-col">
             <!-- filter header -->
             <div class="h-15 flex justify-between px-7 items-center bg-gray-200">
                 <span class="font-textBold">فیلتر</span>
-                <span id="filter-close-btn">
+                <button type="button" id="filter-close-btn" class="cursor-pointer">
                     <i class="fa-regular fa-circle-xmark"></i>
-                </span>
+                </button>
             </div>
 
             <!-- filter content -->
@@ -38,49 +39,49 @@
                         </span>
                     </label>
                     <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                        <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
+                        <input type="checkbox" value="2" class="peer sr-only category-filter-checkbox" />
                         <span class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
                         <span class="text-sm text-AbaSecondary font-textMedium">
                             آب بند سازی
                         </span>
                     </label>
                     <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                        <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
+                        <input type="checkbox" value="3" class="peer sr-only category-filter-checkbox" />
                         <span class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
                         <span class="text-sm text-AbaSecondary font-textMedium">
                             ثابت سازی
                         </span>
                     </label>
                     <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                        <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
+                        <input type="checkbox" value="4" class="peer sr-only category-filter-checkbox" />
                         <span class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
                         <span class="text-sm text-AbaSecondary font-textMedium">
                             ترمیم بتن و مقاوم سازی
                         </span>
                     </label>
                     <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                        <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
+                        <input type="checkbox" value="5" class="peer sr-only category-filter-checkbox" />
                         <span class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
                         <span class="text-sm text-AbaSecondary font-textMedium">
                             نگهداری بتن
                         </span>
                     </label>
                     <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                        <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
+                        <input type="checkbox" value="6" class="peer sr-only category-filter-checkbox" />
                         <span class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
                         <span class="text-sm text-AbaSecondary font-textMedium">
                             رنگ ها و پوشش ها
                         </span>
                     </label>
                     <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                        <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
+                        <input type="checkbox" value="7" class="peer sr-only category-filter-checkbox" />
                         <span class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
                         <span class="text-sm text-AbaSecondary font-textMedium">
                             کاشی کاری
                         </span>
                     </label>
                     <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                        <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
+                        <input type="checkbox" value="8" class="peer sr-only category-filter-checkbox" />
                         <span class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
                         <span class="text-sm text-AbaSecondary font-textMedium">
                             سیستم های حفاظتی مقاوم شیمیایی
@@ -93,9 +94,15 @@
 
             <!-- filter buttons -->
             <div
-                class=" h-15 fixed bottom-0 border-t border-gray-300 w-full flex items-center justify-center gap-x-3 px-5 py-10 font-textBold">
-                <button class="px-3 py-3 text-center bg-AbaPrimary rounded-xl w-full">اعمال </button>
-                <button class="px-3 py-3 text-center bg-gray-400 text-white rounded-xl w-full">حذف فیلتر</button>
+                class="h-15 fixed bottom-0 border-t border-gray-300 bg-white w-full flex items-center justify-center gap-x-3 px-5 py-10 font-textBold">
+                <button type="button" data-filter-apply
+                    class="px-3 py-3 text-center bg-AbaPrimary rounded-xl w-full cursor-pointer">
+                    اعمال
+                </button>
+                <button type="button" data-filter-reset
+                    class="px-3 py-3 text-center bg-gray-400 text-white rounded-xl w-full cursor-pointer">
+                    حذف فیلتر
+                </button>
             </div>
 
         </div>
@@ -4164,7 +4171,7 @@
     <div class="bg-black/40 fixed size-vh inset-0 transition-all z-10 hidden" id="overlay"></div>
     <script src="vendor/fontAwesome/fontAwesome.js"></script>
     <script src="scripts/app.js"></script>
-    <script src="scripts/pages/onlineProducts.js"></script>
+    <script src="scripts/pages/onlineProducts.js" type="module"></script>
 </body>
 
 </html>
