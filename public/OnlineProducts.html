@@ -14,7 +14,7 @@
 
     <!-- filter section -->
     <section id="product-filter"
-        class="fixed inset-0 z-20 bg-white overflow-y-auto md:hidden opacity-0 pointer-events-none transition-opacity duration-200 ease-out">
+        class="fixed inset-0 z-20 bg-white overflow-y-auto md:hidden opacity-0 pointer-events-none transition-opacity duration-200 ease-out hidden">
         <div class="flex flex-col">
             <!-- filter header -->
             <div class="h-15 flex justify-between px-7 items-center bg-gray-200">
@@ -111,7 +111,46 @@
     <!-- filter section -->
 
     <!-- sorting section -->
-    <section></section>
+    <section id="product-sort"
+        class="fixed bottom-0 right-0 left-0 z-20 bg-white overflow-y-auto md:hidden shadow-2xl transition-transform duration-300 ease-out rounded-t-2xl translate-y-full">
+        <div class="flex flex-col">
+            <!-- sorting header -->
+            <div class="h-15 flex justify-between px-7 items-center bg-gray-200 ">
+                <span class="font-textBold">مرتب‌سازی براساس</span>
+                <button type="button" id="sorting-close-btn" class="cursor-pointer">
+                    <i class="fa-regular fa-circle-xmark"></i>
+                </button>
+            </div>
+            <!-- sorting header -->
+            <!-- sorting content -->
+            <div class="px-5 divide-y divide-gray-200 flex flex-col">
+                <button type="button" data-sort-option data-sort-value="default"
+                    class="py-4 px-2 flex items-center justify-between text-right cursor-pointer transition-colors text-gray-700 hover:bg-gray-50">
+                    <span>پیشفرض</span>
+                    <span data-sort-check
+                        class="hidden size-5 rounded-full bg-AbaSecondary text-white items-center justify-center text-xs">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+                </button>
+                <button type="button" data-sort-option data-sort-value="newest"
+                    class="py-4 px-2 flex items-center justify-between text-right cursor-pointer transition-colors text-gray-700 hover:bg-gray-50">
+                    <span>جدیدترین</span>
+                    <span data-sort-check
+                        class="hidden size-5 rounded-full bg-AbaSecondary text-white items-center justify-center text-xs">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+                </button>
+                <button type="button" data-sort-option data-sort-value="popular"
+                    class="py-4 px-2 flex items-center justify-between text-right cursor-pointer transition-colors text-gray-700 hover:bg-gray-50">
+                    <span>پربازدیدترین</span>
+                    <span data-sort-check
+                        class="hidden size-5 rounded-full bg-AbaSecondary text-white items-center justify-center text-xs">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
     <!-- sorting section -->
 
     <!-- header section -->
@@ -3388,6 +3427,8 @@
         <!-- onlineProducts List -->
         <section id="onlineProducts-section" aria-labelledby="onlineProducts-buttons"
             class="mt-5 md:mt-12 mx-auto w-[95%] lg:w-[90%]">
+
+            <!-- filter section -->
             <div id="filter-section" class="flex justify-evenly gap-x-2 font-textBold ">
                 <div class="flex justify-start flex-1 ">
                     <button
@@ -3397,13 +3438,15 @@
                     </button>
                 </div>
                 <div class="flex justify-start flex-1">
-                    <button
-                        class="bg-white px-3 py-2 border-2 border-slate-400 w-full rounded-lg flex items-center gap-x-1 justify-center text-AbaSecondary cursor-pointer">
-                        <span><i class="fa-solid fa-filter"></i></span><span>دسته بندی</span>
+                    <button type="button" id="sort-btn"
+                        class="bg-white px-3 py-2 border-2 border-slate-400 w-full rounded-lg flex items-center gap-x-1.5 justify-center text-AbaSecondary cursor-pointer">
+                        <span><i class="fa-solid fa-arrow-down-wide-short"></i></span>
+                        <span>مرتب‌سازی:</span>
+                        <span data-sort-current class="text-xs font-textRegular text-slate-600">پیشفرض</span>
                     </button>
                 </div>
             </div>
-            <!-- categories container Title and subtitle -->
+            <!-- filter section -->
 
 
             <!-- categories list container -->

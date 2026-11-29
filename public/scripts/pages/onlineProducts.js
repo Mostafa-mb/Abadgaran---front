@@ -1,4 +1,5 @@
 import { MobileFilterComponent } from "../components/mobileFilters/mobileFilter.js";
+import { MobileSortComponent } from "../components/mobileSort/mobileSort.js";
 
 const productFilter = new MobileFilterComponent({
   panelId: "product-filter",
@@ -10,5 +11,15 @@ const productFilter = new MobileFilterComponent({
   },
   onReset: () => {
     console.log("فیلترها پاک شدند");
+  },
+});
+
+const productSort = new MobileSortComponent({
+  panelId: "product-sort",
+  openBtnId: "sort-btn",
+  closeBtnId: "sorting-close-btn",
+  defaultValue: "default",
+  onChange: ({ value, label }) => {
+    console.log("مرتب‌سازی فعال:", value, "| عنوان:", label);
   },
 });
