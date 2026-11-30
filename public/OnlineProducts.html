@@ -3391,7 +3391,7 @@
         </div>
     </header>
 
-    <!-- main content v2 -->
+    <!-- main content -->
     <main>
         <!-- online Product Banner -->
         <section aria-labelledby="banner-heading">
@@ -3450,147 +3450,168 @@
 
 
             <div class="flex gap-x-10 mt-8 md:mt-10">
+                <!-- desktop sidebar (filter + sort) -->
+                <aside id="desktop-sidebar" aria-label="فیلتر و مرتب‌سازی"
+                    class="hidden md:flex flex-col gap-y-4 w-72 lg:w-80 shrink-0">
 
-                <!-- filter and sorting sections in desktop -->
-                <div class="hidden md:flex flex-col gap-y-4">
                     <!-- desktop filter section -->
-                    <div id="desktopFilter-section"
-                        class="flex-col gap-y-2 p-4 flex w-40 border border-gray-300 rounded-xl min-w-73 divide-y divide-gray-200 *:py-4 first:py-0 h-fit">
+                    <section id="desktopFilter-section"
+                        class="flex flex-col gap-y-2 p-4 w-full border border-gray-300 rounded-xl divide-y divide-gray-200 *:py-4 first:py-0 h-fit bg-white">
                         <!-- filter header -->
                         <div class="text-2xl flex items-center gap-x-2 font-titleMedium">
                             <span><i class="fa-solid fa-filter"></i></span>
-                            <span class="">فیلترها</span>
+                            <span>فیلترها</span>
                         </div>
-                        <!-- filter header -->
-                        <!-- filter input -->
-                        <div
-                            class="flex justify-between items-center py-3 px-3 rounded-sm bg-gray-100 border border-gray-200 mt-2">
-                            <input type="text" class="outline-0" placeholder="جستجو محصول ...">
-                            <span class="flex items-center justify-center">
-                                <i class="fa-solid fa-magnifying-glass"></i>
-                            </span>
+
+                        <!-- filter search input -->
+                        <div class="mt-2">
+                            <label for="desktop-filter-search" class="sr-only">جستجو محصول</label>
+                            <div
+                                class="flex justify-between items-center py-2.5 px-3 rounded-lg bg-gray-100 border border-gray-200 focus-within:border-AbaSecondary transition-colors">
+                                <input id="desktop-filter-search" type="text"
+                                    class="w-full bg-transparent outline-0 text-sm text-gray-800 placeholder:text-gray-500"
+                                    placeholder="جستجو محصول ..." />
+                                <span class="flex items-center justify-center text-gray-500 shrink-0 mr-2">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </span>
+                            </div>
                         </div>
-                        <!-- filter input -->
-                        <!-- filter group Items -->
+
+                        <!-- filter group items -->
                         <div class="py-4 flex flex-col">
-                            <div class="font-textBold ">
+                            <div class="font-textBold text-gray-900">
                                 <span>گروه های محصولی</span>
                             </div>
-                            <div class="mt-5 pr-5 flex flex-col gap-y-3">
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
+                            <div class="mt-4 pr-2 flex flex-col gap-y-3">
+                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none py-0.5">
                                     <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
+                                        class="size-5 rounded bg-gray-300 transition-colors peer-checked:bg-AbaSecondary shrink-0"></span>
                                     <span class="text-sm text-AbaSecondary font-textMedium">
                                         افزودنی‌های بتن
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
+                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none py-0.5">
                                     <input type="checkbox" value="2" class="peer sr-only category-filter-checkbox" />
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
+                                        class="size-5 rounded bg-gray-300 transition-colors peer-checked:bg-AbaSecondary shrink-0"></span>
                                     <span class="text-sm text-AbaSecondary font-textMedium">
                                         آب بند سازی
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
+                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none py-0.5">
                                     <input type="checkbox" value="3" class="peer sr-only category-filter-checkbox" />
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
+                                        class="size-5 rounded bg-gray-300 transition-colors peer-checked:bg-AbaSecondary shrink-0"></span>
                                     <span class="text-sm text-AbaSecondary font-textMedium">
                                         ثابت سازی
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
+                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none py-0.5">
                                     <input type="checkbox" value="4" class="peer sr-only category-filter-checkbox" />
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
+                                        class="size-5 rounded bg-gray-300 transition-colors peer-checked:bg-AbaSecondary shrink-0"></span>
                                     <span class="text-sm text-AbaSecondary font-textMedium">
                                         ترمیم بتن و مقاوم سازی
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
+                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none py-0.5">
                                     <input type="checkbox" value="5" class="peer sr-only category-filter-checkbox" />
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
+                                        class="size-5 rounded bg-gray-300 transition-colors peer-checked:bg-AbaSecondary shrink-0"></span>
                                     <span class="text-sm text-AbaSecondary font-textMedium">
                                         نگهداری بتن
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
+                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none py-0.5">
                                     <input type="checkbox" value="6" class="peer sr-only category-filter-checkbox" />
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
+                                        class="size-5 rounded bg-gray-300 transition-colors peer-checked:bg-AbaSecondary shrink-0"></span>
                                     <span class="text-sm text-AbaSecondary font-textMedium">
                                         رنگ ها و پوشش ها
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
+                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none py-0.5">
                                     <input type="checkbox" value="7" class="peer sr-only category-filter-checkbox" />
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
+                                        class="size-5 rounded bg-gray-300 transition-colors peer-checked:bg-AbaSecondary shrink-0"></span>
                                     <span class="text-sm text-AbaSecondary font-textMedium">
                                         کاشی کاری
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
+                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none py-0.5">
                                     <input type="checkbox" value="8" class="peer sr-only category-filter-checkbox" />
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
+                                        class="size-5 rounded bg-gray-300 transition-colors peer-checked:bg-AbaSecondary shrink-0"></span>
                                     <span class="text-sm text-AbaSecondary font-textMedium">
                                         سیستم های حفاظتی مقاوم شیمیایی
                                     </span>
                                 </label>
                             </div>
-
                         </div>
-                        <!-- filter group Items -->
-                    </div>
-                    <!-- desktop filter section -->
+                    </section>
 
                     <!-- desktop sorting section -->
-                    <div id="desktopSort-section"
-                        class="flex-col gap-y-2 p-4 flex w-40 border border-gray-300 rounded-xl min-w-73 divide-y divide-gray-200 *:py-4 first:py-0 h-fit">
-                        <!-- filter header -->
+                    <section id="desktopSort-section"
+                        class="flex flex-col gap-y-2 p-4 w-full border border-gray-300 rounded-xl divide-y divide-gray-200 *:py-4 first:py-0 h-fit bg-white">
+                        <!-- sort header -->
                         <div class="text-2xl flex items-center gap-x-2 font-titleMedium">
                             <span><i class="fa-solid fa-arrow-down-wide-short"></i></span>
-                            <span class="">مرتب سازی</span>
+                            <span>مرتب سازی</span>
                         </div>
-                        <!-- filter header -->
 
-                        <!-- filter group Items -->
+                        <!-- sort radio items -->
                         <div class="py-4 flex flex-col">
-                            <div class=" pr-5 flex flex-col gap-y-3">
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                                    <input type="checkbox" value="1" class="peer sr-only category-filter-checkbox" />
+                            <div class="pr-2 flex flex-col gap-y-3" role="radiogroup" aria-label="مرتب‌سازی">
+                                <label
+                                    class="group flex items-center gap-x-2.5 cursor-pointer select-none py-1 rounded-md hover:bg-gray-50 transition-colors">
+                                    <input type="radio" name="desktop-sort" value="newest"
+                                        class="peer sr-only desktop-sort-radio" />
+                                    <!-- هم‌سطحِ مستقیمِ input با کلاس peer -->
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
-                                    <span class="text-sm text-AbaSecondary font-textMedium">
+                                        class="flex items-center justify-center size-5 rounded-full border-2 border-gray-400 transition-colors shrink-0 peer-checked:border-AbaSecondary">
+                                        <span
+                                            class="size-2.5 rounded-full bg-AbaSecondary scale-0 transition-transform duration-150 group-has-[:checked]:scale-100"></span>
+                                    </span>
+                                    <span
+                                        class="text-sm text-gray-700 font-textMedium transition-colors peer-checked:text-AbaSecondary peer-checked:font-textBold">
                                         پیشفرض
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                                    <input type="checkbox" value="2" class="peer sr-only category-filter-checkbox" />
+                                <label
+                                    class="group flex items-center gap-x-2.5 cursor-pointer select-none py-1 rounded-md hover:bg-gray-50 transition-colors">
+                                    <input type="radio" name="desktop-sort" value="newest"
+                                        class="peer sr-only desktop-sort-radio" />
+                                    <!-- هم‌سطحِ مستقیمِ input با کلاس peer -->
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
-                                    <span class="text-sm text-AbaSecondary font-textMedium">
+                                        class="flex items-center justify-center size-5 rounded-full border-2 border-gray-400 transition-colors shrink-0 peer-checked:border-AbaSecondary">
+                                        <span
+                                            class="size-2.5 rounded-full bg-AbaSecondary scale-0 transition-transform duration-150 group-has-[:checked]:scale-100"></span>
+                                    </span>
+                                    <span
+                                        class="text-sm text-gray-700 font-textMedium transition-colors peer-checked:text-AbaSecondary peer-checked:font-textBold">
                                         جدیدترین
                                     </span>
                                 </label>
-                                <label class="flex items-center gap-x-2.5 cursor-pointer select-none">
-                                    <input type="checkbox" value="3" class="peer sr-only category-filter-checkbox" />
+                                <label
+                                    class="group flex items-center gap-x-2.5 cursor-pointer select-none py-1 rounded-md hover:bg-gray-50 transition-colors">
+                                    <input type="radio" name="desktop-sort" value="newest"
+                                        class="peer sr-only desktop-sort-radio" />
+                                    <!-- هم‌سطحِ مستقیمِ input با کلاس peer -->
                                     <span
-                                        class="size-5 rounded  bg-gray-300 transition-colors peer-checked:bg-AbaSecondary"></span>
-                                    <span class="text-sm text-AbaSecondary font-textMedium">
+                                        class="flex items-center justify-center size-5 rounded-full border-2 border-gray-400 transition-colors shrink-0 peer-checked:border-AbaSecondary">
+                                        <span
+                                            class="size-2.5 rounded-full bg-AbaSecondary scale-0 transition-transform duration-150 group-has-[:checked]:scale-100"></span>
+                                    </span>
+                                    <span
+                                        class="text-sm text-gray-700 font-textMedium transition-colors peer-checked:text-AbaSecondary peer-checked:font-textBold">
                                         پربازدیدترین
                                     </span>
                                 </label>
                             </div>
                         </div>
-                        <!-- filter group Items -->
-                    </div>
-                    <!-- desktop sorting section -->
-                </div>
+                    </section>
+                </aside>
 
 
                 <!-- categories list container -->
