@@ -1335,6 +1335,9 @@
     }
     background-image: linear-gradient(var(--tw-gradient-stops));
   }
+  .bg-\[url\(\'\/public\/images\/banners\/onlineProductBanner\.webp\'\)\] {
+    background-image: url('/public/images/banners/onlineProductBanner.webp');
+  }
   .bg-\[url\(\'\/public\/images\/category\/categoryBanner\.webp\'\)\] {
     background-image: url('/public/images/category/categoryBanner.webp');
   }
@@ -2581,6 +2584,9 @@
   .ltr\:border-l-4:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
     border-left-style: var(--tw-border-style);
     border-left-width: 4px;
+  }
+  .ltr\:bg-\[url\(\'\/public\/images\/banners\/onlineProductBanner-Reverse\.webp\'\)\]:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+    background-image: url('/public/images/banners/onlineProductBanner-Reverse.webp');
   }
   .ltr\:bg-\[url\(\'\/public\/images\/category\/categoryBannerLtr\.webp\'\)\]:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
     background-image: url('/public/images/category/categoryBannerLtr.webp');
