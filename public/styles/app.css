@@ -1338,6 +1338,9 @@
   .bg-\[url\(\'\/public\/images\/banners\/onlineProductBanner\.webp\'\)\] {
     background-image: url('/public/images/banners/onlineProductBanner.webp');
   }
+  .bg-\[url\(\'\/public\/images\/banners\/productsBanner\.webp\'\)\] {
+    background-image: url('/public/images/banners/productsBanner.webp');
+  }
   .bg-\[url\(\'\/public\/images\/category\/categoryBanner\.webp\'\)\] {
     background-image: url('/public/images/category/categoryBanner.webp');
   }
@@ -1547,6 +1550,9 @@
     font-size: var(--text-xs);
     line-height: var(--tw-leading, var(--text-xs--line-height));
   }
+  .text-\[8px\] {
+    font-size: 8px;
+  }
   .text-\[10px\] {
     font-size: 10px;
   }
@@ -1594,6 +1600,9 @@
   .tracking-tight {
     --tw-tracking: var(--tracking-tight);
     letter-spacing: var(--tracking-tight);
+  }
+  .text-balance {
+    text-wrap: balance;
   }
   .text-pretty {
     text-wrap: pretty;
@@ -2530,6 +2539,10 @@
       font-size: var(--text-xl);
       line-height: var(--tw-leading, var(--text-xl--line-height));
     }
+    .lg\:text-xs {
+      font-size: var(--text-xs);
+      line-height: var(--tw-leading, var(--text-xs--line-height));
+    }
   }
   @media (width >= 80rem) {
     .xl\:grid-cols-4 {
@@ -2587,6 +2600,9 @@
   }
   .ltr\:bg-\[url\(\'\/public\/images\/banners\/onlineProductBanner-Reverse\.webp\'\)\]:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
     background-image: url('/public/images/banners/onlineProductBanner-Reverse.webp');
+  }
+  .ltr\:bg-\[url\(\'\/public\/images\/banners\/productsBannerReverse\.webp\'\)\]:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+    background-image: url('/public/images/banners/productsBannerReverse.webp');
   }
   .ltr\:bg-\[url\(\'\/public\/images\/category\/categoryBannerLtr\.webp\'\)\]:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
     background-image: url('/public/images/category/categoryBannerLtr.webp');
