@@ -3393,11 +3393,11 @@
 
     <!-- main content -->
     <main>
-        <!-- online Product Banner -->
+        <!-- Products Banner -->
         <section aria-labelledby="banner-heading">
             <div
                 class="bg-[url('/public/images/banners/productsBanner.webp')] ltr:bg-[url('/public/images/banners/productsBannerReverse.webp')] bg-no-repeat bg-cover bg-center min-h-52 md:min-h-80 lg:min-h-100 font-textMedium  w-full flex flex-col">
-                <div class="rtl:pr-3 ltr:pl-3 lg:rtl:pr-20 lg:ltr:pl-20 py-2 flex-1 flex flex-col">
+                <div class="py-2 flex-1 flex flex-col w-[95%] md:w-[90%] mx-auto">
                     <nav aria-label="Breadcrumb">
                         <ul class="flex gap-x-1 text-[10px] md:text-xs lg:text-sm items-center text-gray-200 py-2">
                             <li class="flex items-center gap-x-3">
@@ -3434,7 +3434,7 @@
             </div>
         </section>
 
-        <!-- onlineProducts List -->
+        <!-- Products List -->
         <section id="onlineProducts-section" aria-labelledby="onlineProducts-buttons"
             class="mt-5 md:mt-12 mx-auto w-[95%] lg:w-[90%]">
 
@@ -3624,9 +3624,10 @@
                 </aside>
 
 
-                <!-- categories list container -->
+                <!-- products list container -->
                 <div
                     class="flex-1 min-w-0 self-start grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  md:items-stretch gap-4 md:gap-5">
+
                     <!-- product card -->
                     <article
                         class="group rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl hover:border-AbaSecondary/30 transition-all duration-300 overflow-hidden flex flex-col">
@@ -3636,11 +3637,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -3660,48 +3661,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -3713,11 +3717,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -3737,48 +3741,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -3790,11 +3797,76 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                    loading="lazy">
+                            </div>
+
+                            <div class="flex flex-col justify-between flex-1 min-w-0 md:p-4 md:pb-3">
+                                <div>
+                                    <!-- weighting section -->
+                                    <div class="flex items-center justify-between gap-2 text-[11px] md:text-xs mb-1.5">
+                                        <span
+                                            class="inline-flex items-center gap-1 text-gray-500 font-textMedium bg-gray-100 px-2 py-0.5 rounded-md">
+                                            <i class="fa-solid fa-cube text-AbaSecondary/70 text-[10px]"></i>
+                                            <span>کیسه 25 کیلوگرمی</span>
+                                        </span>
+                                    </div>
+
+
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABABOND FRP H25 PACKAGE PRO
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                           بسته مقاوم سازی ویژه مناطق گرم (بالاتر از 25 درجه سانتیگراد)
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
+                                    <p
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                      
+                                    </p>
+
+
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product detail button section -->
+                        <div
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
+
+                            <!-- product detail button -->
+                            <a href="#"
+                                class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
+                                <span>مشاهده محصول</span>
+                                <i
+                                    class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- product card -->
+                    <article
+                        class="group rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl hover:border-AbaSecondary/30 transition-all duration-300 overflow-hidden flex flex-col">
+
+                        <div class="flex flex-row md:flex-col p-3 md:p-0 gap-3.5 md:gap-0 flex-1">
+
+                            <!-- product image -->
+                            <div
+                                class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -3814,48 +3886,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -3867,11 +3942,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -3891,48 +3966,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -3944,11 +4022,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -3968,48 +4046,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -4021,11 +4102,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -4045,48 +4126,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -4098,11 +4182,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -4122,48 +4206,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -4175,11 +4262,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -4199,48 +4286,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -4252,11 +4342,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -4276,48 +4366,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -4329,11 +4422,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -4353,48 +4446,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -4406,11 +4502,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -4430,48 +4526,51 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
                     <!-- product card -->
@@ -4483,11 +4582,11 @@
                             <!-- product image -->
                             <div
                                 class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
+                                <!-- online product status in desktop -->
                                 <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
+                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-emerald-600 backdrop-blur-xs px-2.5 py-2 items-center gap-x-1.5 rounded-lg text-white text-xs shadow-xs">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    <span class="font-textBold">فروش آنلاین</span>
                                 </div>
 
                                 <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
@@ -4507,285 +4606,56 @@
 
                                         <!-- category in mobile view -->
                                         <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
+                                            class="md:hidden text-[10px] font-textBold text-white bg-emerald-600 px-2 py-0.5 rounded-md truncate">
+                                            فروش آنلاین
                                         </span>
                                     </div>
 
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
 
-                                    <!-- product persian name -->
+                                    <div class="rtl:pr-2 ltr:pl-2 rtl:border-r-4 border-AbaPrimary rounded-sm">
+                                        <!-- product english name -->
+                                        <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
+                                            dir="ltr" style="text-align: right;">
+                                            ABA ANTIFREEZE
+                                        </h2>
+
+                                        <!-- product persian name -->
+                                        <p
+                                            class="font-textRegular text-gray-700 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
+                                            ضد یخ بتن
+                                        </p>
+                                    </div>
+
+                                    <!-- product description -->
                                     <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
+                                        class="mt-3 text-[10px] md:text-xs text-gray-500 text-justify line-clamp-3 font-textRegular">
+                                        ABA ANTIFREEZE ماده افزودنی شتابدهنده واکنش هیدراسیون سیمان میباشد که ساز و کار
+                                        عملکرد آن بر اساس کوتاه شدن زمان گیرش و سرعت بخشیدن به روند سختشدگی اولیه در بتن
+                                        تازه ریخته شده میباشد و بدین ترتیب استحکام اولیه لازم برای مقاومت در برابر
+                                        آسیبهای ناشی از انجماد و امکان اجرا در سرما را فراهم مینماید
                                     </p>
+
+
                                 </div>
                             </div>
                         </div>
-
-                        <!-- price and product detail button section -->
+                        <!-- product detail button section -->
                         <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
+                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-end gap-3">
 
                             <!-- product detail button -->
                             <a href="#"
                                 class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
+                                <span>مشاهده محصول</span>
                                 <i
                                     class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
                             </a>
                         </div>
-
                     </article>
 
-                    <!-- product card -->
-                    <article
-                        class="group rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl hover:border-AbaSecondary/30 transition-all duration-300 overflow-hidden flex flex-col">
 
-                        <div class="flex flex-row md:flex-col p-3 md:p-0 gap-3.5 md:gap-0 flex-1">
-
-                            <!-- product image -->
-                            <div
-                                class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
-                                <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
-                                </div>
-
-                                <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                    loading="lazy">
-                            </div>
-
-                            <div class="flex flex-col justify-between flex-1 min-w-0 md:p-4 md:pb-3">
-                                <div>
-                                    <!-- weighting section -->
-                                    <div class="flex items-center justify-between gap-2 text-[11px] md:text-xs mb-1.5">
-                                        <span
-                                            class="inline-flex items-center gap-1 text-gray-500 font-textMedium bg-gray-100 px-2 py-0.5 rounded-md">
-                                            <i class="fa-solid fa-cube text-AbaSecondary/70 text-[10px]"></i>
-                                            <span>کیسه 25 کیلوگرمی</span>
-                                        </span>
-
-                                        <!-- category in mobile view -->
-                                        <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
-                                        </span>
-                                    </div>
-
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
-
-                                    <!-- product persian name -->
-                                    <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- price and product detail button section -->
-                        <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
-
-                            <!-- product detail button -->
-                            <a href="#"
-                                class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
-                                <i
-                                    class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
-                            </a>
-                        </div>
-
-                    </article>
-
-                    <!-- product card -->
-                    <article
-                        class="group rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl hover:border-AbaSecondary/30 transition-all duration-300 overflow-hidden flex flex-col">
-
-                        <div class="flex flex-row md:flex-col p-3 md:p-0 gap-3.5 md:gap-0 flex-1">
-
-                            <!-- product image -->
-                            <div
-                                class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
-                                <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
-                                </div>
-
-                                <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                    loading="lazy">
-                            </div>
-
-                            <div class="flex flex-col justify-between flex-1 min-w-0 md:p-4 md:pb-3">
-                                <div>
-                                    <!-- weighting section -->
-                                    <div class="flex items-center justify-between gap-2 text-[11px] md:text-xs mb-1.5">
-                                        <span
-                                            class="inline-flex items-center gap-1 text-gray-500 font-textMedium bg-gray-100 px-2 py-0.5 rounded-md">
-                                            <i class="fa-solid fa-cube text-AbaSecondary/70 text-[10px]"></i>
-                                            <span>کیسه 25 کیلوگرمی</span>
-                                        </span>
-
-                                        <!-- category in mobile view -->
-                                        <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
-                                        </span>
-                                    </div>
-
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
-
-                                    <!-- product persian name -->
-                                    <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- price and product detail button section -->
-                        <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
-
-                            <!-- product detail button -->
-                            <a href="#"
-                                class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
-                                <i
-                                    class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
-                            </a>
-                        </div>
-
-                    </article>
-
-                    <!-- product card -->
-                    <article
-                        class="group rounded-2xl bg-white border border-gray-200/80 shadow-sm hover:shadow-xl hover:border-AbaSecondary/30 transition-all duration-300 overflow-hidden flex flex-col">
-
-                        <div class="flex flex-row md:flex-col p-3 md:p-0 gap-3.5 md:gap-0 flex-1">
-
-                            <!-- product image -->
-                            <div
-                                class="relative w-26 h-26 sm:w-30 sm:h-30 md:w-full md:h-auto md:aspect-video shrink-0 rounded-xl md:rounded-none bg-gray-50 overflow-hidden">
-                                <!-- category in desktop -->
-                                <div
-                                    class="hidden md:flex absolute left-3 top-3 z-10 bg-AbaPrimary/95 backdrop-blur-xs px-2.5 py-1 items-center gap-x-1.5 rounded-lg text-AbaSecondary text-xs shadow-xs">
-                                    <i class="fa-solid fa-vial text-[11px]"></i>
-                                    <span class="font-textBold">افزودنی های بتن</span>
-                                </div>
-
-                                <img src="images/onlineProducts/onlineProduct.webp" alt="E.M.GROUT-C"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                    loading="lazy">
-                            </div>
-
-                            <div class="flex flex-col justify-between flex-1 min-w-0 md:p-4 md:pb-3">
-                                <div>
-                                    <!-- weighting section -->
-                                    <div class="flex items-center justify-between gap-2 text-[11px] md:text-xs mb-1.5">
-                                        <span
-                                            class="inline-flex items-center gap-1 text-gray-500 font-textMedium bg-gray-100 px-2 py-0.5 rounded-md">
-                                            <i class="fa-solid fa-cube text-AbaSecondary/70 text-[10px]"></i>
-                                            <span>کیسه 25 کیلوگرمی</span>
-                                        </span>
-
-                                        <!-- category in mobile view -->
-                                        <span
-                                            class="md:hidden text-[10px] font-textBold text-AbaSecondary bg-AbaPrimary/40 px-2 py-0.5 rounded-md truncate">
-                                            افزودنی بتن
-                                        </span>
-                                    </div>
-
-                                    <!-- product english name -->
-                                    <h2 class="font-sans font-bold text-sm md:text-base text-gray-900 tracking-tight truncate group-hover:text-AbaSecondary transition-colors"
-                                        dir="ltr" style="text-align: right;">
-                                        E.M.GROUT-C
-                                    </h2>
-
-                                    <!-- product persian name -->
-                                    <p
-                                        class="font-textRegular text-gray-500 text-xs md:text-sm mt-1 line-clamp-2 leading-relaxed">
-                                        گروت آماده ویژه سیمانی با مقاومت فشاری بالا
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- price and product detail button section -->
-                        <div
-                            class="px-3 pb-3 pt-2.5 md:px-4 md:pb-4 md:pt-3 bg-gray-50/70 md:bg-white border-t border-gray-100 flex flex-row md:flex-col items-center md:items-stretch justify-between gap-3">
-
-                            <!-- قیمت -->
-                            <div class="flex flex-col md:flex-row md:items-baseline md:justify-between">
-                                <span class="text-[10px] md:text-xs text-gray-400 font-textRegular">قیمت واحد:</span>
-                                <div class="flex items-baseline gap-x-1">
-                                    <span class="font-textBold text-base md:text-lg text-gray-900">3,850,000</span>
-                                    <span class="text-[11px] md:text-xs font-textMedium text-gray-500">تومان</span>
-                                </div>
-                            </div>
-
-                            <!-- product detail button -->
-                            <a href="#"
-                                class="px-4 py-2.5 md:w-full rounded-xl bg-AbaSecondary hover:bg-AbaPrimary text-white hover:text-AbaSecondary transition-all duration-200 flex items-center justify-center gap-x-2 text-xs md:text-sm font-textBold shadow-xs shrink-0">
-                                <span>مشاهده و خرید</span>
-                                <i
-                                    class="fa-solid fa-arrow-left text-xs transition-transform group-hover:-translate-x-1"></i>
-                            </a>
-                        </div>
-
-                    </article>
                 </div>
             </div>
-
-
-
         </section>
     </main>
 
